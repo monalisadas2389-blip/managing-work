@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my first portfolio website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">Monalisa Das</div>
+            <ul>
+                <li> <a href="#home">home</a></li>
+                <li> <a href="#about">about</a></li>
+                <li> <a href="#skill">skill</a></li>
+                <li> <a href="#contact">contact</a></li>
+            </ul>
+            <section class="home" id="home"></section>
+            <section class="about" id="about"></section>
+            <section class="skill" id="skill"></section>
+
+        </nav>
+    </header>
+    <main>
+        <section class="home">
+            <div class="left">
+                <div class="first-slide">
+                    <span class="greet">Welcome!</span>
+                    <p class="one">"Hi, I'm Monalisa. I am a second-year BCA student with a passionate focus on <span id="bold1">web development.</span> 
+                         I love writing clean code, solving complex logic, and bringing creative.</p>
+                </div>
+                <div class="second-slide">
+                    <div class="two">Backed by <span id="bold">strong communication skills,</span> I love collaborating on team projects.</div>
+                </div>
+                
+            </section>
+            
+            <!-- about me -->
+            <section class="about">
+                <div class="about-heading">about</div>
+                <div class="passion">
+                    
+                    I'm currently exploring new technologies, strengthening my coding skills, and turning my learning into practice.
+                    I'm excited to grow as a developer and build meaningful digital experiences.
+                    <div class="right">
+                        <img src="lady.jpg" alt="my photo">
+                    </div>
+                </div>
+            </section>
+
+        <!-- //my skills -->
+        <section class="mySkill">
+            <h3 class="skill-heading">skills</h3>
+            <ul>
+                <li><img src="2nd.jpg" alt="html"><span>HTML</span></li>
+                <li><img src="3.jpg" alt="css"><span>CSS</span></li>
+                <li><img src="4.jpg" alt="js"><span>Java Script</span></li>
+                <li><img src="5.jpg" alt="RS"><span>Responsive <br>Design</span></li>
+                <li><img src="6.jpg" alt="DSA"><span>DSA</span></li>
+                
+                
+            </ul>
+            <h4 class="language">Languages</h4>
+            <ul>
+                <li><img src="7.jpg" alt="python"><span>Python</span></li>
+                <li><img src="8.jpg" alt="c++"><span>C++</span></li>
+            </ul>
+            <h4 class="tools">Tools</h4>
+            <ul>
+                <li><img src="9.jpg" alt="vs code"></li>
+                <li><img src="10.jpg" alt="git"></li>
+            </ul>
+
+        </section>
+
+        <!-- contact section -->
+        <div class="contact-heading">
+            <h3>contact</h3>
+            <h2>Hello! <br>Let's work together on your next project</h2>
+        </div>
+
+        <section id="contact">
+            <div class="contact-container">
+
+            <!-- left side-contact information -->
+            <div class="contact-info">
+                <div class="email-icon">✉</div>
+                <h2> For <br>any inquiries,<br> please email: </h2>
+                <a href="mailto:Monalisadas2389@gmail.com" class="email-link"> Monalisadas2389@gmail.com </a>
+                <p>or Send a message via this form</p>
+                <div class="phone"> 📞 <a href="tel:9242002389">9242002389</a>
+                </div>
+            </div>
+            </div>
+        <!-- right side-email form -->
+        <div class="contact">
+            <!-- <h3 class="text-contact">Contact</h3> -->
+            <form action="https://formsubmit.co/Monalisadas2389@gmail.com" method="POST">
+
+
+                <div class="contact-info">
+                    <div class="input-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" required placeholder="your name">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required placeholder="your email" >
+                    </div>
+
+                    <div class="input-group"> <label for="message">Write a message</label>
+                        <textarea id="message" name="message" rows="3" required placeholder="your message..."></textarea>
+                    </div>
+                    <input type="hidden" name="_captcha" value="true">
+                    <input type="hidden" name="_subject" value="New Portfolio Contact Message">
+
+                    <button type="submit">Submit</button>
+            </form>
+        </div>
+         </section>
+    </main>
+</body>
+
+</html>

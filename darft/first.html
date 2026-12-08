@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my first portfolio website</title>
+    <link rel="stylesheet" href="style_02.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">Monalisa Das</div>
+            <ul>
+                <li> <a href="#home">home</a></li>
+                <li> <a href="#about">about</a></li>
+                <li> <a href="#skill">skill</a></li>
+                <li> <a href="#contact">contact</a></li>
+            </ul>
+            <section class="home" id="home"></section>
+            <section class="about" id="about"></section>
+            <section class="skill" id="skill"></section>
+
+        </nav>
+    </header>
+    <main>
+        <section class="home">
+            <div class="left">
+                <div class="first-slide">
+                    <div class="greet">Welcome!</div>
+                    <div class="one">"Hi, I'm Monalisa. I am a second-year BCA student with a passionate focus on
+                        web development. I love writing clean code, solving complex logic, and bringing creative.</div>
+                </div>
+                <div class="second-slide">
+                    <div class="two">Backed by <span id="bold">strong communication skills,</span> I love collaborating on team projects.</div>
+                </div>
+
+                <div class="right">
+                    <img src="lady.jpg" height="150px" alt="my photo">
+                </div>
+        </section>
+
+        <!-- about me -->
+        <section class="about">
+            <div class="passion">
+
+                I'm passionate about web development and programming. I'm currently
+                exploring new technologies, strengthening my coding skills, and turning my learning into practice.
+                I'm excited to grow as a developer and build meaningful digital experiences.
+            </div>
+        </section>
+
+        <!-- //my skills -->
+        <section class="mySkill">
+            <div class="skill-heading">skills</div>
+            <ul>
+                <li>HTMl</li>
+                <li>CSS</li>
+                <li>Java Script</li>
+                <li>Responsive Design</li>
+
+            </ul>
+            <div class="language">Languages</div>
+            <ul>
+                <li>python</li>
+                <li>c++</li>
+            </ul>
+
+        </section>
+
+        <!-- contact section -->
+        <div class="contact-heading">
+            <h2>Hello! <br>Let's work together on your next project</h2>
+        </div>
+
+        <section id="contact">
+            <div class="contact-container">
+
+            <!-- left side-contact information -->
+            <div class="contact-info">
+                <div class="email-icon">✉</div>
+                <h2> For <br>any inquiries,<br> please email: </h2>
+                <a href="mailto:Monalisadas2389@gmail.com" class="email-link"> Monalisadas2389@gmail.com </a>
+                <p>or Send a message via this form</p>
+                <div class="phone"> 📞 <a href="tel:9242002389">9242002389</a>
+                </div>
+            </div>
+            </div>
+        <!-- right side-email form -->
+        <div class="contact">
+            <h3 class="text-contact">Contact</h3>
+            <form action="https://formsubmit.co/Monalisadas2389@gmail.com" method="POST">
+
+
+                <div class="contact-info">
+                    <div class="input-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="input-group"> <label for="message">Write a message</label>
+                        <textarea id="message" name="message" rows="3" required></textarea>
+                    </div>
+                    <input type="hidden" name="_captcha" value="true">
+                    <input type="hidden" name="_subject" value="New Portfolio Contact Message">
+
+                    <button type="submit">Submit</button>
+            </form>
+        </div>
+         </section>
+    </main>
+</body>
+
+</html>

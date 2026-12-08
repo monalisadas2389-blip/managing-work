@@ -1,0 +1,229 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Fira+Code:wght@400;500;600&display=swap');
+
+/* Basic Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #11172b;
+    color: white;
+}
+
+header {
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #ff1493;
+}
+
+/* home sill contact */
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    justify-content: right;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    /* transition: 0.3s; */
+}
+
+nav ul li a:hover {
+    color: palevioletred;
+    font-size: large;
+    font-weight: bold;
+}
+
+#bold,
+#bold1 {
+    font-size: bold;
+    font-family: "Playwrite CU Guides", cursive;
+    font: weight 1500px;
+    color: rgb(246, 249, 51);
+}
+
+/* home section  */
+.home {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px;
+}
+
+.right img {
+    display: flex;
+    justify-content: center;
+    padding-left: 50vh;
+    padding-top: 10px;
+    height: 30vh;
+    border-radius: 10px;
+    filter: drop-shadow(0 0 20px #ff1493);
+    animation: float 3s ease-in-out infinite;
+}
+
+/* about section */
+.about-heading {
+    text-decoration: underline;
+    text-align: center;
+    font-weight: bold;
+    color: #ff1493;
+}
+
+.passion {
+    padding: 80px;
+    margin: 50px;
+    display: flex;
+    justify-content: space-around;
+    border: solid #60173d 1px;
+}
+
+
+/* skill section */
+
+.skill-heading {
+
+    text-decoration: underline;
+    text-align: center;
+    font-weight: bold;
+    color: #ff1493;
+
+}
+
+/* .mySkill div{
+    height:50px;
+    display:flex;
+    justify-content: space-around;
+} */
+.mySkill img {
+    height: 50px;
+    width: 55px;
+}
+
+.mySkill ul {
+    display: flex;
+    padding: 10px;
+    padding-bottom: 0;
+    align-items: stretch;
+    gap: 25px;
+}
+
+.mySkill span {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.mySkill li {
+    padding: 15px 10px;
+    border: 1px solid#514080;
+    background: #1A1333;
+    justify-content: center;
+    justify-content: space-around;
+    gap: 10px;
+    align-items: center;
+
+
+}
+
+
+.language {
+    display: flex;
+    justify-content: space-around;
+    text-decoration: underline;
+    padding: 10px;
+    color: #ff1493;
+}
+
+.tools {
+    display: flex;
+    justify-content: space-around;
+    text-decoration: underline;
+    padding: 10px;
+    color: #ff1493;
+}
+
+
+.mySkill ul {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    padding-bottom: 25px;
+    /* padding:25px; */
+    padding: 80px;
+    margin: 50px;
+    border: solid #60173d 1px;
+}
+
+/* contact section */
+.contact-heading h3 {
+    text-decoration: underline;
+    text-align: center;
+    font-weight: bold;
+    color: #ff1493;
+}
+
+.contact-heading {
+    padding: 50px;
+}
+
+.contact-info {
+    font-weight: bold;
+    padding: 50px;
+    color: palevioletred;
+
+}
+
+#contact {
+    display: flex;
+    justify-content: space-between;
+    gap: 90px;
+    justify-content: center;
+}
+
+.input-group {
+    padding-bottom: 20px;
+
+}
+
+
+#name,
+#email,
+#message:focus {
+    border: 1.5px solid #ff1493;
+    outline: none;
+    box-shadow: 0 0 5px pink;
+    background-color: #fff0f5;
+
+}
+
+button {
+    background: palevioletred;
+    color: #fff0f5;
+    padding-right: 15px;
+    padding: 8px;
+    font-weight: bold;
+    border: 1.5px solid#ff1493;
+}
+button:hover{
+    font-size: large;
+    font-weight: bold;
+    cursor: pointer;
+}
